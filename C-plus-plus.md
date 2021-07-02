@@ -3,16 +3,16 @@
 ***
 
 ### 基础类
-> 教授C++基本的语法知识。
+> C++ 基础知识 -- 语法、关键字、标准库。
 
 ⚪《C++ Primer》
 
 ***
 
 ### 进阶类
-> C++实战经验的总结。
+> 给予设计出优秀的 C++ 程序的专家级建议。
 
-⚪《Effictive C++》  
+⚪《Effictive C++》   
 ⚪《More Effictive C++》  
 ⚪《Effective Morden C++》  
 ⚪《深度探索C++对象模型》  
